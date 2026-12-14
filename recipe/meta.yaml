@@ -11,7 +11,7 @@ source:
     - libmad-{{ version }}-fixes-1.patch  # [not win]
 
 build:
-  number: 1001
+  number: 1002
   run_exports:
     # https://abi-laboratory.pro/tracker/timeline/libmad
     - {{ pin_subpackage("libmad", max_pin="x.x") }}
