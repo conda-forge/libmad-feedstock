@@ -24,6 +24,7 @@ requirements:
     - libtool    # [unix]
     - make       # [unix]
     - {{ compiler('c') }}
+    - {{ stdlib("c") }}
   host:
     - pkgconfig  # [not win]
 
